@@ -89,7 +89,8 @@ function t(key: keyof typeof TEXT, lang: Lang) {
 }
 const ingName = (id: string, lang: Lang) => (lang === "ja" ? ingById[id]?.name_ja : ingById[id]?.name_en) ?? id;
 const money = (n: number) => `$${n.toFixed(2)}`;
-const titleCase = (s: string) => s.replace(/\b\p{Ll}/gu, (c) => c.toUpperCase());
+// Capitalise words only after a space or "(" so "brink's" stays "Brink's", not "Brink'S"
+const titleCase = (s: string) => s.replace(/(^|[\s(&])(\p{Ll})/gu, (_m, pre: string, c: string) => pre + c.toUpperCase());
 
 /** Product name without the brand repeated at the start ("woolworths woolworths fresh onions" -> "Woolworths Fresh Onions") */
 function productLabel(o: { brand: string; name: string; size: string }) {
