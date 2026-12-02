@@ -13,10 +13,10 @@ export type StoreOffers = {
   error?: string;
 };
 
-export function buildBasket(missingIds: string[], so: StoreOffers): StoreBasket {
+export function buildBasket(missingIds: string[], so: StoreOffers, kgById: Record<string, number> = {}): StoreBasket {
   const items: PickedItem[] = missingIds.map((id) => {
     const offer = so.picks[id] ?? null;
-    return { ingredientId: id, offer, lineTotal: offer ? lineCost(offer) : 0 };
+    return { ingredientId: id, offer, lineTotal: offer ? lineCost(offer, kgById[id]) : 0 };
   });
   const total = Math.round(items.reduce((s, i) => s + i.lineTotal, 0) * 100) / 100;
   const missing = items.filter((i) => !i.offer).map((i) => i.ingredientId);
@@ -38,8 +38,12 @@ export function buildBasket(missingIds: string[], so: StoreOffers): StoreBasket 
  * then cheaper total; then nearer.
  * Ingredients that no store has are ignored when counting "complete".
  */
-export function compareStores(missingIds: string[], storeOffers: StoreOffers[]): CompareResult {
-  const baskets = storeOffers.map((so) => buildBasket(missingIds, so));
+export function compareStores(
+  missingIds: string[],
+  storeOffers: StoreOffers[],
+  kgById: Record<string, number> = {}
+): CompareResult {
+  const baskets = storeOffers.map((so) => buildBasket(missingIds, so, kgById));
   const priced = baskets.filter((b) => b.source !== "error");
   const notFoundAnywhere = missingIds.filter((id) => priced.every((b) => b.missingIds.includes(id)));
 

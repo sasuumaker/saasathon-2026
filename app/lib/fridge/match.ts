@@ -19,7 +19,7 @@ export const CATEGORY_DEPTS: Record<string, string[]> = {
 /** Departments that never hold a cooking ingredient */
 const BLOCKED_DEPTS = ["baby", "pets", "household", "health & body", "cleaning"];
 
-type Rule = Pick<Ingredient, "must" | "exclude"> & Partial<Pick<Ingredient, "category" | "dept" | "min_size">>;
+type Rule = Pick<Ingredient, "must" | "exclude"> & Partial<Pick<Ingredient, "category" | "dept" | "min_size" | "kg">>;
 
 function normalise(text: string): string {
   return ` ${text.toLowerCase().replace(/[^a-z0-9&%]+/g, " ").trim()} `;
@@ -68,9 +68,12 @@ export function matchesIngredient(offer: Offer, rule: Rule): boolean {
   return true;
 }
 
-/** Amount this offer adds to the basket (per-kg items are counted as BY_WEIGHT_KG) */
-export function lineCost(offer: Offer): number {
-  const cost = offer.byWeight ? offer.price * BY_WEIGHT_KG : offer.price;
+/**
+ * Amount this offer adds to the basket. Per-kg items are counted as `kg` (default BY_WEIGHT_KG),
+ * but never less than the smallest amount the store sells (e.g. "min order 1kg").
+ */
+export function lineCost(offer: Offer, kg = BY_WEIGHT_KG): number {
+  const cost = offer.byWeight ? offer.price * Math.max(kg, offer.minKg ?? 0) : offer.price;
   return Math.round(cost * 100) / 100;
 }
 
@@ -81,5 +84,6 @@ export function lineCost(offer: Offer): number {
 export function pickCheapest(offers: Offer[], rule: Rule): Offer | null {
   const ok = offers.filter((o) => o.inStock && o.price > 0 && matchesIngredient(o, rule));
   if (ok.length === 0) return null;
-  return ok.reduce((best, o) => (lineCost(o) < lineCost(best) ? o : best));
+  const kg = rule.kg ?? BY_WEIGHT_KG;
+  return ok.reduce((best, o) => (lineCost(o, kg) < lineCost(best, kg) ? o : best));
 }

@@ -96,7 +96,9 @@
    "hot chocolate",
    "malt",
    "milo",
-   "protein"
+   "protein",
+   "uht",
+   "long life"
   ],
   "min_size": "1l"
  },
@@ -570,7 +572,8 @@
    "stir fry",
    "stirfry",
    "medley"
-  ]
+  ],
+  "kg": 0.25
  },
  {
   "id": "tomato",
@@ -657,7 +660,8 @@
    "cereal",
    "snack",
    "flavoured"
-  ]
+  ],
+  "kg": 0.4
  },
  {
   "id": "mushroom",
@@ -727,7 +731,8 @@
    "garlic",
    "sliced shiitake",
    "shiitake"
-  ]
+  ],
+  "kg": 0.25
  },
  {
   "id": "spinach",
@@ -790,6 +795,10 @@
    "plant",
    "kit",
    "salad kit"
+  ],
+  "kg": 0.2,
+  "search_alt": [
+   "spinach"
   ]
  },
  {
@@ -946,6 +955,11 @@
    "plant",
    "spray",
    "spread"
+  ],
+  "kg": 0.05,
+  "search_alt": [
+   "garlic",
+   "fresh garlic"
   ]
  },
  {
@@ -1035,7 +1049,8 @@
    "crunch",
    "chocolate",
    "crystallized"
-  ]
+  ],
+  "kg": 0.05
  },
  {
   "id": "cucumber",
@@ -1097,7 +1112,8 @@
    "seed",
    "seedling",
    "plant"
-  ]
+  ],
+  "kg": 0.3
  },
  {
   "id": "lettuce",
@@ -1376,7 +1392,8 @@
    "burger",
    "stuffed",
    "kit"
-  ]
+  ],
+  "kg": 0.3
  },
  {
   "id": "avocado",
@@ -1426,7 +1443,8 @@
    "seedling",
    "tree",
    "cream"
-  ]
+  ],
+  "kg": 0.25
  },
  {
   "id": "canned-sweetcorn",
@@ -1566,6 +1584,9 @@
    "tenderbasted",
    "4kg",
    "bulk"
+  ],
+  "search_alt": [
+   "chicken thighs boneless"
   ]
  },
  {
@@ -1645,7 +1666,8 @@
    "kit",
    "meal",
    "cutlet",
-   "slice"
+   "slice",
+   "shaved"
   ]
  },
  {
@@ -1858,6 +1880,9 @@
    "pâté",
    "extract",
    "bovril"
+  ],
+  "search_alt": [
+   "beef stir fry"
   ]
  },
  {
@@ -1941,7 +1966,11 @@
    "liver",
    "kidney",
    "tongue",
-   "cheek"
+   "cheek",
+   "diced"
+  ],
+  "search_alt": [
+   "pork stir fry"
   ]
  },
  {
@@ -2231,6 +2260,10 @@
    "red",
    "jerky",
    "portions in"
+  ],
+  "kg": 0.3,
+  "search_alt": [
+   "salmon"
   ]
  },
  {
@@ -3179,7 +3212,8 @@
    "hummus",
    "spread",
    "avocado"
-  ]
+  ],
+  "kg": 0.3
  },
  {
   "id": "banana",
@@ -3264,7 +3298,9 @@
    "spread",
    "sauce",
    "berries",
-   "apple"
+   "apple",
+   "cooking",
+   "green"
   ]
  },
  {
@@ -3805,7 +3841,6 @@
   ],
   "exclude": [
    "soy",
-   "sauce",
    "teriyaki",
    "dressing",
    "marinade",
@@ -3833,6 +3868,9 @@
    "dashi",
    "vinegar",
    "sushi"
+  ],
+  "search_alt": [
+   "hon mirin"
   ]
  },
  {
@@ -3983,6 +4021,9 @@
    "hot sauce",
    "sweet chilli",
    "mango"
+  ],
+  "search_alt": [
+   "golden curry"
   ]
  },
  {

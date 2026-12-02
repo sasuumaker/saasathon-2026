@@ -3,8 +3,7 @@ import ingredientsJson from "@/data/fridge/ingredients.json";
 import recipesJson from "@/data/fridge/recipes.json";
 import storesJson from "@/data/fridge/stores.json";
 import type { Ingredient, Offer, Recipe, Store } from "@/app/lib/fridge/types";
-import { pickCheapest } from "@/app/lib/fridge/match";
-import { searchStore } from "@/app/lib/fridge/live";
+import { pickWithFallback } from "@/app/lib/fridge/live";
 
 /**
  * Development only: price every recipe ingredient at the given stores, to save as
@@ -22,7 +21,7 @@ export async function GET(request: NextRequest) {
     picks[store.id] = {};
     for (const ing of ings) {
       try {
-        picks[store.id][ing.id] = pickCheapest(await searchStore(store, ing.search, 15000), ing);
+        picks[store.id][ing.id] = await pickWithFallback(store, ing, 15000);
       } catch {
         picks[store.id][ing.id] = null;
       }

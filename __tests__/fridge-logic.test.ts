@@ -64,6 +64,14 @@ describe("matchesIngredient / pickCheapest", () => {
     expect(lineCost(onlyKg)).toBe(5.5);
   });
 
+  test("per-kg items use the ingredient's amount but never less than the store's minimum order", () => {
+    const minOrder = offer("Chicken Thighs Boneless", 16.99, { byWeight: true, minKg: 1 });
+    expect(lineCost(minOrder)).toBe(16.99);
+    const ginger = offer("Fresh Ginger", 9.99, { byWeight: true });
+    expect(lineCost(ginger, 0.05)).toBe(0.5);
+    expect(pickCheapest([ginger, offer("Ginger Paste", 3.5)], { must: ["ginger"], exclude: [], kg: 0.05 })?.name).toBe("Fresh Ginger");
+  });
+
   test("returns null when nothing matches", () => {
     expect(pickCheapest([offer("Sauvignon Blanc", 17.99)], { must: ["dashi"], exclude: [] })).toBeNull();
   });

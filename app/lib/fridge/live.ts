@@ -39,6 +39,7 @@ export function normaliseWoolworths(item: any): Offer {
     regularPrice: regular,
     onSale: price < regular,
     byWeight: item.unit === "Kg",
+    minKg: item.unit === "Kg" && typeof item.quantity?.min === "number" ? item.quantity.min : undefined,
     inStock: item.availabilityStatus ? item.availabilityStatus === "In Stock" : item.stockLevel !== 0,
     imageUrl: item.images?.small ?? item.images?.big ?? "",
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -191,6 +192,15 @@ export async function searchStore(store: Store, query: string, ms = STORE_TIMEOU
   return offers;
 }
 
+/** Search with the main query; if nothing matches, try the other queries one by one */
+export async function pickWithFallback(store: Store, ing: Ingredient, ms = STORE_TIMEOUT_MS): Promise<Offer | null> {
+  for (const q of [ing.search, ...(ing.search_alt ?? [])]) {
+    const pick = pickCheapest(await searchStore(store, q, ms), ing);
+    if (pick) return pick;
+  }
+  return null;
+}
+
 export type StorePicks = {
   picks: Record<string, Offer | null>;
   source: "live" | "snapshot" | "error";
@@ -219,7 +229,7 @@ export async function priceStore(store: Store, ingredients: Ingredient[], ms = S
   try {
     const entries = await withTimeout(
       Promise.all(
-        ingredients.map(async (ing) => [ing.id, pickCheapest(await searchStore(store, ing.search, ms), ing)] as const)
+        ingredients.map(async (ing) => [ing.id, await pickWithFallback(store, ing, ms)] as const)
       ),
       ms
     );

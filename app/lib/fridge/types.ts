@@ -15,6 +15,8 @@ export type Ingredient = {
   fridge: boolean;
   /** Query sent to the supermarket search */
   search: string;
+  /** Other queries tried in order when the main one finds nothing at a store */
+  search_alt?: string[];
   /** Product name (lowercased) must contain at least one of these */
   must: string[];
   /** Product name (lowercased) must contain none of these */
@@ -23,6 +25,8 @@ export type Ingredient = {
   dept?: string[];
   /** Other ingredient ids that count as having this one (e.g. uncooked rice for cooked rice) */
   also?: string[];
+  /** Kilograms bought when the product is sold per kg (default 0.5) */
+  kg?: number;
   /** Smallest pack to consider, e.g. "1l" or "500g" (skips tiny packs such as 300ml milk) */
   min_size?: string;
 };
@@ -74,6 +78,8 @@ export type Offer = {
   byWeight: boolean;
   inStock: boolean;
   imageUrl: string;
+  /** Smallest amount you can buy for per-kg products (kg) */
+  minKg?: number;
   /** Department / category names from the supermarket, lowercased, joined with " | " ("" = unknown) */
   dept: string;
 };
