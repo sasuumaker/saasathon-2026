@@ -1,0 +1,14 @@
+[
+ {"id":"city","name_en":"City Centre","name_ja":"中心部（シティ）","lat":-43.5321,"lng":172.6362},
+ {"id":"riccarton","name_en":"Riccarton","name_ja":"リッカートン","lat":-43.5300,"lng":172.5930},
+ {"id":"ilam","name_en":"Ilam / University","name_ja":"アイラム（カンタベリー大学）","lat":-43.5235,"lng":172.5820},
+ {"id":"hornby","name_en":"Hornby","name_ja":"ホーンビー","lat":-43.5440,"lng":172.5250},
+ {"id":"halswell","name_en":"Halswell","name_ja":"ハルスウェル","lat":-43.5850,"lng":172.5700},
+ {"id":"papanui","name_en":"Papanui","name_ja":"パパヌイ","lat":-43.4930,"lng":172.6100},
+ {"id":"shirley","name_en":"Shirley","name_ja":"シャーリー","lat":-43.5080,"lng":172.6600},
+ {"id":"linwood","name_en":"Linwood","name_ja":"リンウッド","lat":-43.5330,"lng":172.6750},
+ {"id":"sydenham","name_en":"Sydenham","name_ja":"シデナム","lat":-43.5550,"lng":172.6360},
+ {"id":"ferrymead","name_en":"Ferrymead","name_ja":"フェリーミード","lat":-43.5570,"lng":172.7000},
+ {"id":"wigram","name_en":"Wigram","name_ja":"ウィグラム","lat":-43.5530,"lng":172.5560},
+ {"id":"rangiora","name_en":"Rangiora","name_ja":"ランギオラ","lat":-43.3040,"lng":172.5950}
+]

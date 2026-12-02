@@ -1,0 +1,1417 @@
+[
+  {
+    "id": "oyakodon",
+    "name_en": "Oyakodon (chicken & egg rice bowl)",
+    "name_ja": "親子丼",
+    "cuisine": "japanese",
+    "time_min": 25,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty_en": "250g",
+        "qty_ja": "250g"
+      },
+      {
+        "id": "onion",
+        "qty_en": "1/2",
+        "qty_ja": "1/2個"
+      },
+      {
+        "id": "eggs",
+        "qty_en": "3",
+        "qty_ja": "3個"
+      },
+      {
+        "id": "rice",
+        "qty_en": "1 cup uncooked",
+        "qty_ja": "米1カップ（ごはん2杯分）"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "3 tbsp",
+        "qty_ja": "大さじ3"
+      },
+      {
+        "id": "mirin",
+        "qty_en": "3 tbsp",
+        "qty_ja": "大さじ3"
+      },
+      {
+        "id": "sugar",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      },
+      {
+        "id": "stock-powder",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      }
+    ],
+    "steps_en": [
+      "Cook the rice. Dissolve the stock powder in 150ml of hot water.",
+      "Slice the onion thinly and cut the chicken into bite-size pieces.",
+      "Simmer the stock, soy sauce, mirin and sugar in a frying pan. Add the onion and chicken and cook for 8 minutes.",
+      "Beat the eggs lightly. Pour in half, cover for 1 minute, then pour in the rest and turn off the heat.",
+      "Spoon the chicken and egg over the hot rice."
+    ],
+    "steps_ja": [
+      "ごはんを炊く。スープの素を熱湯150mlで溶かす。",
+      "玉ねぎは薄切り、鶏肉は一口大に切る。",
+      "フライパンにスープ、しょうゆ、みりん、砂糖を入れて煮立て、玉ねぎと鶏肉を入れて8分煮る。",
+      "卵を軽く溶く。半分を回し入れてふたをして1分待ち、残りを入れて火を止める。",
+      "温かいごはんにのせる。"
+    ]
+  },
+  {
+    "id": "shogayaki",
+    "name_en": "Ginger pork (shogayaki)",
+    "name_ja": "豚の生姜焼き",
+    "cuisine": "japanese",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "pork-strips",
+        "qty_en": "300g",
+        "qty_ja": "300g"
+      },
+      {
+        "id": "ginger",
+        "qty_en": "1 thumb, grated",
+        "qty_ja": "1かけ（すりおろす）"
+      },
+      {
+        "id": "onion",
+        "qty_en": "1/2",
+        "qty_ja": "1/2個"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "mirin",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "sugar",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      },
+      {
+        "id": "cabbage",
+        "qty_en": "2 handfuls, shredded",
+        "qty_ja": "2つかみ（せん切り）"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      }
+    ],
+    "steps_en": [
+      "Mix the grated ginger, soy sauce, mirin and sugar in a bowl.",
+      "Slice the onion. Shred the cabbage and put it on plates.",
+      "Heat the oil in a frying pan and cook the pork and onion over high heat for 4 minutes.",
+      "Pour in the sauce and cook for 2 more minutes until it coats the pork.",
+      "Serve the pork on top of or next to the cabbage."
+    ],
+    "steps_ja": [
+      "しょうがをすりおろし、しょうゆ、みりん、砂糖と混ぜてタレを作る。",
+      "玉ねぎは薄切り、キャベツはせん切りにして皿に盛る。",
+      "フライパンに油を熱し、豚肉と玉ねぎを強火で4分炒める。",
+      "タレを入れて2分ほど、豚肉にからむまで炒める。",
+      "キャベツの横に盛る。"
+    ]
+  },
+  {
+    "id": "teriyaki-chicken",
+    "name_en": "Teriyaki chicken",
+    "name_ja": "照り焼きチキン",
+    "cuisine": "japanese",
+    "time_min": 25,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "chicken-thigh",
+        "qty_en": "300g",
+        "qty_ja": "300g"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "3 tbsp",
+        "qty_ja": "大さじ3"
+      },
+      {
+        "id": "mirin",
+        "qty_en": "3 tbsp",
+        "qty_ja": "大さじ3"
+      },
+      {
+        "id": "sugar",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "rice",
+        "qty_en": "1 cup uncooked",
+        "qty_ja": "米1カップ（ごはん2杯分）"
+      },
+      {
+        "id": "cucumber",
+        "qty_en": "1/2, sliced",
+        "qty_ja": "1/2本（薄切り）"
+      }
+    ],
+    "steps_en": [
+      "Cook the rice. Slice the cucumber.",
+      "Mix the soy sauce, mirin and sugar in a small bowl.",
+      "Heat the oil in a frying pan. Cook the chicken skin side down for 6 minutes, then flip and cook for 5 minutes.",
+      "Pour in the sauce and simmer for 3 minutes, turning the chicken, until sticky and glossy.",
+      "Slice the chicken and serve with rice, the cucumber and the pan sauce."
+    ],
+    "steps_ja": [
+      "ごはんを炊く。きゅうりを薄切りにする。",
+      "しょうゆ、みりん、砂糖を小さな器で混ぜる。",
+      "フライパンに油を熱し、鶏肉を皮目から6分焼き、裏返して5分焼く。",
+      "タレを入れ、鶏肉を返しながら3分煮てとろみをつける。",
+      "食べやすく切り、ごはん、きゅうり、タレを添える。"
+    ]
+  },
+  {
+    "id": "okonomiyaki",
+    "name_en": "Okonomiyaki (savoury cabbage pancake)",
+    "name_ja": "お好み焼き",
+    "cuisine": "japanese",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "cabbage",
+        "qty_en": "1/4 head, finely chopped",
+        "qty_ja": "1/4玉（粗みじん切り）"
+      },
+      {
+        "id": "eggs",
+        "qty_en": "2",
+        "qty_ja": "2個"
+      },
+      {
+        "id": "plain-flour",
+        "qty_en": "1/2 cup",
+        "qty_ja": "1/2カップ"
+      },
+      {
+        "id": "bacon",
+        "qty_en": "4 rashers",
+        "qty_ja": "4枚"
+      },
+      {
+        "id": "tomato-sauce",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "worcestershire-sauce",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "mayonnaise",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      }
+    ],
+    "steps_en": [
+      "Mix the flour with 1/2 cup of water, then add the eggs and the cabbage and stir.",
+      "Heat the oil in a frying pan over medium heat. Pour in half the batter and lay half the bacon on top.",
+      "Cook for 5 minutes, flip, and cook for another 5 minutes. Repeat for the second pancake.",
+      "Mix the tomato sauce and Worcestershire sauce to make the topping sauce.",
+      "Brush the sauce on top and drizzle with mayonnaise."
+    ],
+    "steps_ja": [
+      "小麦粉に水1/2カップを混ぜ、卵とキャベツを加えてさっくり混ぜる。",
+      "フライパンに油を熱し、生地の半量を丸く流し、ベーコンの半量をのせる。",
+      "中火で5分焼き、裏返してさらに5分焼く。残りも同じように焼く。",
+      "ケチャップとウスターソースを混ぜてソースを作る。",
+      "ソースを塗り、マヨネーズをかける。"
+    ]
+  },
+  {
+    "id": "yakisoba",
+    "name_en": "Yakisoba (stir-fried noodles)",
+    "name_ja": "焼きそば",
+    "cuisine": "japanese",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "egg-noodles",
+        "qty_en": "2 packs (about 400g)",
+        "qty_ja": "2袋（約400g）"
+      },
+      {
+        "id": "pork-strips",
+        "qty_en": "150g",
+        "qty_ja": "150g"
+      },
+      {
+        "id": "cabbage",
+        "qty_en": "2 big handfuls",
+        "qty_ja": "大きく2つかみ"
+      },
+      {
+        "id": "carrot",
+        "qty_en": "1 small",
+        "qty_ja": "小1本"
+      },
+      {
+        "id": "onion",
+        "qty_en": "1/2",
+        "qty_ja": "1/2個"
+      },
+      {
+        "id": "oyster-sauce",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      }
+    ],
+    "steps_en": [
+      "Loosen the noodles by running them under hot water. Slice the cabbage, carrot and onion.",
+      "Heat the oil in a large pan. Stir-fry the pork for 3 minutes.",
+      "Add the vegetables and cook for 4 minutes.",
+      "Add the noodles, oyster sauce, soy sauce and 2 tbsp water. Toss for 3 minutes.",
+      "Serve hot."
+    ],
+    "steps_ja": [
+      "麺は熱湯をかけてほぐす。キャベツ、にんじん、玉ねぎを切る。",
+      "大きめのフライパンに油を熱し、豚肉を3分炒める。",
+      "野菜を加えて4分炒める。",
+      "麺、オイスターソース、しょうゆ、水大さじ2を加えて3分炒め合わせる。",
+      "熱いうちに盛る。"
+    ]
+  },
+  {
+    "id": "miso-soup-tofu",
+    "name_en": "Miso soup with tofu",
+    "name_ja": "豆腐のみそ汁",
+    "cuisine": "japanese",
+    "time_min": 10,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "tofu",
+        "qty_en": "1/2 block (150g)",
+        "qty_ja": "1/2丁（150g）"
+      },
+      {
+        "id": "miso-paste",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "spring-onion",
+        "qty_en": "2 stalks",
+        "qty_ja": "2本"
+      },
+      {
+        "id": "stock-powder",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      }
+    ],
+    "steps_en": [
+      "Bring 500ml of water to a boil and stir in the stock powder.",
+      "Cut the tofu into 1.5cm cubes and add it. Simmer gently for 2 minutes.",
+      "Turn the heat to low. Dissolve the miso in a ladle of the hot soup and stir it back in. Do not boil.",
+      "Slice the spring onions and sprinkle them on top."
+    ],
+    "steps_ja": [
+      "水500mlを沸かし、スープの素を溶かす。",
+      "豆腐を1.5cm角に切って入れ、弱火で2分温める。",
+      "火を弱め、おたまに味噌をとって少しの汁で溶いてから鍋に戻す。沸騰させない。",
+      "ねぎを小口切りにして散らす。"
+    ]
+  },
+  {
+    "id": "tamagoyaki",
+    "name_en": "Tamagoyaki (Japanese rolled omelette)",
+    "name_ja": "卵焼き",
+    "cuisine": "japanese",
+    "time_min": 15,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "qty_en": "4",
+        "qty_ja": "4個"
+      },
+      {
+        "id": "sugar",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      },
+      {
+        "id": "mirin",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      }
+    ],
+    "steps_en": [
+      "Beat the eggs with the sugar, soy sauce, mirin and 2 tbsp of water.",
+      "Heat a small frying pan on medium-low and wipe it with oil. Pour in a thin layer of egg.",
+      "When the surface is almost set, roll the egg toward you. Push it to the far side.",
+      "Oil the empty part of the pan, pour in more egg, lift the roll so egg runs underneath, and roll again. Repeat until the egg is used up.",
+      "Rest for 1 minute, then slice."
+    ],
+    "steps_ja": [
+      "卵に砂糖、しょうゆ、みりん、水大さじ2を入れて溶きほぐす。",
+      "小さめのフライパンを中弱火で熱して油をなじませ、卵液を薄く流す。",
+      "表面が固まりかけたら手前に巻き、奥へ寄せる。",
+      "空いた所に油をひいて卵液を流し、巻いた卵の下にも流して巻く。これを繰り返す。",
+      "1分休ませてから切る。"
+    ]
+  },
+  {
+    "id": "japanese-curry",
+    "name_en": "Japanese curry rice",
+    "name_ja": "カレーライス",
+    "cuisine": "japanese",
+    "time_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "curry-roux",
+        "qty_en": "1/2 box (4 blocks)",
+        "qty_ja": "1/2箱（4かけ）"
+      },
+      {
+        "id": "chicken-thigh",
+        "qty_en": "300g",
+        "qty_ja": "300g"
+      },
+      {
+        "id": "potato",
+        "qty_en": "2 medium",
+        "qty_ja": "中2個"
+      },
+      {
+        "id": "carrot",
+        "qty_en": "1",
+        "qty_ja": "1本"
+      },
+      {
+        "id": "onion",
+        "qty_en": "1",
+        "qty_ja": "1個"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "rice",
+        "qty_en": "1 1/2 cups uncooked",
+        "qty_ja": "米1.5カップ"
+      }
+    ],
+    "steps_en": [
+      "Start the rice. Cut the chicken, potato, carrot and onion into small bite-size pieces so they cook fast.",
+      "Heat the oil in a pot and cook the onion and chicken for 4 minutes.",
+      "Add the potato, carrot and 600ml of water. Simmer for 12 minutes until soft.",
+      "Turn off the heat, break in the curry roux and stir until it dissolves. Simmer on low for 3 minutes.",
+      "Serve over the rice."
+    ],
+    "steps_ja": [
+      "ごはんを炊き始める。鶏肉、じゃがいも、にんじん、玉ねぎは火が通りやすいよう小さめの一口大に切る。",
+      "鍋に油を熱し、玉ねぎと鶏肉を4分炒める。",
+      "じゃがいも、にんじん、水600mlを入れ、12分ほどやわらかくなるまで煮る。",
+      "火を止めてルーを割り入れ、溶けるまで混ぜる。弱火で3分煮る。",
+      "ごはんにかける。"
+    ]
+  },
+  {
+    "id": "nikujaga",
+    "name_en": "Nikujaga (beef & potato stew)",
+    "name_ja": "肉じゃが",
+    "cuisine": "japanese",
+    "time_min": 30,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "beef-strips",
+        "qty_en": "200g",
+        "qty_ja": "200g"
+      },
+      {
+        "id": "potato",
+        "qty_en": "3 medium",
+        "qty_ja": "中3個"
+      },
+      {
+        "id": "onion",
+        "qty_en": "1",
+        "qty_ja": "1個"
+      },
+      {
+        "id": "carrot",
+        "qty_en": "1",
+        "qty_ja": "1本"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "3 tbsp",
+        "qty_ja": "大さじ3"
+      },
+      {
+        "id": "mirin",
+        "qty_en": "3 tbsp",
+        "qty_ja": "大さじ3"
+      },
+      {
+        "id": "sugar",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      }
+    ],
+    "steps_en": [
+      "Cut the potatoes and carrot into 2cm pieces and slice the onion.",
+      "Heat the oil in a pot and stir-fry the beef for 2 minutes. Add the vegetables and stir for 2 minutes.",
+      "Add 300ml of water, the soy sauce, mirin and sugar. Bring to a boil.",
+      "Cover and simmer on medium-low for 15 minutes until the potato is soft.",
+      "Remove the lid and simmer for 3 more minutes to reduce the liquid."
+    ],
+    "steps_ja": [
+      "じゃがいもとにんじんは2cmの角切り、玉ねぎは薄切りにする。",
+      "鍋に油を熱し、牛肉を2分炒め、野菜を加えて2分炒める。",
+      "水300ml、しょうゆ、みりん、砂糖を入れて煮立てる。",
+      "ふたをして中弱火で15分、じゃがいもがやわらかくなるまで煮る。",
+      "ふたを取り、3分ほど煮詰める。"
+    ]
+  },
+  {
+    "id": "gyudon",
+    "name_en": "Gyudon (beef rice bowl)",
+    "name_ja": "牛丼",
+    "cuisine": "japanese",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "beef-strips",
+        "qty_en": "250g",
+        "qty_ja": "250g"
+      },
+      {
+        "id": "onion",
+        "qty_en": "1",
+        "qty_ja": "1個"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "3 tbsp",
+        "qty_ja": "大さじ3"
+      },
+      {
+        "id": "mirin",
+        "qty_en": "3 tbsp",
+        "qty_ja": "大さじ3"
+      },
+      {
+        "id": "sugar",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "rice",
+        "qty_en": "1 cup uncooked",
+        "qty_ja": "米1カップ（ごはん2杯分）"
+      },
+      {
+        "id": "stock-powder",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      }
+    ],
+    "steps_en": [
+      "Cook the rice. Dissolve the stock powder in 150ml of hot water.",
+      "Slice the onion thinly.",
+      "In a pan, simmer the stock, soy sauce, mirin and sugar. Add the onion and cook for 5 minutes.",
+      "Add the beef and cook for 4 minutes, skimming off any foam.",
+      "Serve the beef and onion over the rice with some of the sauce."
+    ],
+    "steps_ja": [
+      "ごはんを炊く。スープの素を熱湯150mlで溶かす。",
+      "玉ねぎを薄切りにする。",
+      "鍋にスープ、しょうゆ、みりん、砂糖を入れて煮立て、玉ねぎを5分煮る。",
+      "牛肉を加え、アクを取りながら4分煮る。",
+      "ごはんにのせ、煮汁をかける。"
+    ]
+  },
+  {
+    "id": "salmon-teriyaki",
+    "name_en": "Salmon teriyaki with broccoli",
+    "name_ja": "鮭の照り焼き",
+    "cuisine": "japanese",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "salmon",
+        "qty_en": "2 fillets (about 300g)",
+        "qty_ja": "2切れ（約300g）"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "mirin",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "sugar",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "broccoli",
+        "qty_en": "1 small head",
+        "qty_ja": "小1個"
+      },
+      {
+        "id": "rice",
+        "qty_en": "1 cup uncooked",
+        "qty_ja": "米1カップ（ごはん2杯分）"
+      },
+      {
+        "id": "lemon",
+        "qty_en": "1/2, in wedges",
+        "qty_ja": "1/2個（くし切り）"
+      }
+    ],
+    "steps_en": [
+      "Cook the rice. Mix the soy sauce, mirin and sugar. Cut the broccoli into florets and the lemon into wedges.",
+      "Heat the oil in a frying pan and cook the salmon skin side down for 4 minutes, then flip and cook for 3 minutes.",
+      "Add the broccoli and 2 tbsp of water, cover, and steam for 3 minutes.",
+      "Pour in the sauce and simmer for 2 minutes, spooning it over the salmon.",
+      "Serve with rice and a squeeze of lemon."
+    ],
+    "steps_ja": [
+      "ごはんを炊く。しょうゆ、みりん、砂糖を混ぜ、ブロッコリーは小房に、レモンはくし切りにする。",
+      "フライパンに油を熱し、鮭を皮目から4分焼き、裏返して3分焼く。",
+      "ブロッコリーと水大さじ2を加え、ふたをして3分蒸し焼きにする。",
+      "タレを入れ、鮭にかけながら2分煮からめる。",
+      "ごはんと一緒に盛り、レモンを絞る。"
+    ]
+  },
+  {
+    "id": "yaki-udon",
+    "name_en": "Yaki udon (stir-fried udon)",
+    "name_ja": "焼きうどん",
+    "cuisine": "japanese",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "udon",
+        "qty_en": "2 packs (about 400g)",
+        "qty_ja": "2玉（約400g）"
+      },
+      {
+        "id": "pork-strips",
+        "qty_en": "150g",
+        "qty_ja": "150g"
+      },
+      {
+        "id": "cabbage",
+        "qty_en": "2 handfuls",
+        "qty_ja": "2つかみ"
+      },
+      {
+        "id": "carrot",
+        "qty_en": "1 small",
+        "qty_ja": "小1本"
+      },
+      {
+        "id": "spring-onion",
+        "qty_en": "2 stalks",
+        "qty_ja": "2本"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "oyster-sauce",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      }
+    ],
+    "steps_en": [
+      "Loosen the udon under hot water. Slice the cabbage, carrot and spring onion.",
+      "Heat the oil in a large pan and stir-fry the pork for 3 minutes.",
+      "Add the cabbage and carrot and cook for 4 minutes.",
+      "Add the udon, soy sauce, oyster sauce and 2 tbsp water. Toss for 3 minutes.",
+      "Top with spring onion."
+    ],
+    "steps_ja": [
+      "うどんは熱湯をかけてほぐす。キャベツ、にんじん、ねぎを切る。",
+      "大きめのフライパンに油を熱し、豚肉を3分炒める。",
+      "キャベツとにんじんを加えて4分炒める。",
+      "うどん、しょうゆ、オイスターソース、水大さじ2を加え、3分炒め合わせる。",
+      "ねぎをのせる。"
+    ]
+  },
+  {
+    "id": "tamago-kake-gohan",
+    "name_en": "Tamago kake gohan (raw-egg-style rice with soy)",
+    "name_ja": "卵かけごはん",
+    "cuisine": "japanese",
+    "time_min": 5,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "qty_en": "1",
+        "qty_ja": "1個"
+      },
+      {
+        "id": "cooked-rice",
+        "qty_en": "1 bowl (about 200g)",
+        "qty_ja": "茶碗1杯（約200g）"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      }
+    ],
+    "steps_en": [
+      "Warm the rice in the microwave until hot.",
+      "Make a small well in the rice and crack in the egg. For safety in NZ, use a fresh, clean, well-stored egg, or stir the egg into the hot rice so it cooks lightly.",
+      "Add the soy sauce and stir briskly until fluffy.",
+      "Eat right away."
+    ],
+    "steps_ja": [
+      "ごはんを電子レンジで温める。",
+      "ごはんの真ん中をくぼませて卵を割り入れる。心配なときは、新鮮な卵を使うか、熱いごはんによく混ぜて火を通す。",
+      "しょうゆを加え、ふんわりするまでかき混ぜる。",
+      "すぐに食べる。"
+    ]
+  },
+  {
+    "id": "egg-fried-rice",
+    "name_en": "Egg fried rice",
+    "name_ja": "卵チャーハン",
+    "cuisine": "asian",
+    "time_min": 15,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "cooked-rice",
+        "qty_en": "2 pouches (about 400g)",
+        "qty_ja": "2パック（約400g）"
+      },
+      {
+        "id": "eggs",
+        "qty_en": "3",
+        "qty_ja": "3個"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "salt",
+        "qty_en": "a pinch",
+        "qty_ja": "ひとつまみ"
+      },
+      {
+        "id": "black-pepper",
+        "qty_en": "a pinch",
+        "qty_ja": "少々"
+      }
+    ],
+    "steps_en": [
+      "Warm the rice in the microwave and break it up with a fork.",
+      "Heat 1 tbsp of oil in a large pan. Scramble the beaten eggs for 1 minute and move them to a plate.",
+      "Add the rest of the oil and the rice. Stir-fry over high heat for 4 minutes.",
+      "Return the eggs, add the soy sauce, salt and pepper, and toss for 1 minute."
+    ],
+    "steps_ja": [
+      "ごはんを電子レンジで温め、フォークでほぐす。",
+      "大きめのフライパンに油大さじ1を熱し、溶き卵を1分ほど炒めて取り出す。",
+      "残りの油を足し、ごはんを強火で4分炒める。",
+      "卵を戻し、しょうゆ、塩、こしょうを加えて1分炒め合わせる。"
+    ]
+  },
+  {
+    "id": "scrambled-eggs-on-toast",
+    "name_en": "Scrambled eggs on toast",
+    "name_ja": "スクランブルエッグトースト",
+    "cuisine": "kiwi",
+    "time_min": 10,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "qty_en": "4",
+        "qty_ja": "4個"
+      },
+      {
+        "id": "bread",
+        "qty_en": "4 slices",
+        "qty_ja": "4枚"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      },
+      {
+        "id": "salt",
+        "qty_en": "a pinch",
+        "qty_ja": "ひとつまみ"
+      },
+      {
+        "id": "black-pepper",
+        "qty_en": "a pinch",
+        "qty_ja": "少々"
+      }
+    ],
+    "steps_en": [
+      "Toast the bread.",
+      "Beat the eggs with the salt and pepper.",
+      "Heat the oil in a non-stick pan on low-medium. Pour in the eggs and stir slowly with a spatula.",
+      "Take the pan off the heat while the eggs are still soft and glossy. They keep cooking.",
+      "Spoon the eggs onto the toast."
+    ],
+    "steps_ja": [
+      "パンをトーストする。",
+      "卵に塩、こしょうを入れて溶く。",
+      "フッ素加工のフライパンに油を中弱火で熱し、卵液を入れてゆっくり混ぜる。",
+      "卵がまだやわらかくつやがあるうちに火から下ろす（余熱で固まる）。",
+      "トーストにのせる。"
+    ]
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "name_en": "Spaghetti bolognese",
+    "name_ja": "ミートソーススパゲッティ",
+    "cuisine": "western",
+    "time_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "spaghetti",
+        "qty_en": "250g",
+        "qty_ja": "250g"
+      },
+      {
+        "id": "beef-mince",
+        "qty_en": "400g",
+        "qty_ja": "400g"
+      },
+      {
+        "id": "onion",
+        "qty_en": "1",
+        "qty_ja": "1個"
+      },
+      {
+        "id": "garlic",
+        "qty_en": "2 cloves",
+        "qty_ja": "2かけ"
+      },
+      {
+        "id": "canned-tomatoes",
+        "qty_en": "1 can (400g)",
+        "qty_ja": "1缶（400g）"
+      },
+      {
+        "id": "tomato-paste",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "salt",
+        "qty_en": "1/2 tsp",
+        "qty_ja": "小さじ1/2"
+      }
+    ],
+    "steps_en": [
+      "Finely chop the onion and garlic.",
+      "Heat the oil in a pan and cook the onion for 3 minutes. Add the garlic and the mince and brown for 6 minutes.",
+      "Stir in the canned tomatoes, tomato paste, salt and 100ml of water. Simmer for 15 minutes.",
+      "Meanwhile, boil the spaghetti in salted water for 10 minutes and drain.",
+      "Serve the sauce on the spaghetti."
+    ],
+    "steps_ja": [
+      "玉ねぎとにんにくをみじん切りにする。",
+      "フライパンに油を熱し、玉ねぎを3分炒め、にんにくとひき肉を加えて6分ほど焼き色がつくまで炒める。",
+      "トマト缶、トマトペースト、塩、水100mlを加えて15分煮る。",
+      "その間に、塩を入れたお湯でスパゲッティを10分ゆでて湯切りする。",
+      "スパゲッティにソースをかける。"
+    ]
+  },
+  {
+    "id": "cheese-omelette",
+    "name_en": "Cheese omelette",
+    "name_ja": "チーズオムレツ",
+    "cuisine": "western",
+    "time_min": 10,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "eggs",
+        "qty_en": "3",
+        "qty_ja": "3個"
+      },
+      {
+        "id": "cheese",
+        "qty_en": "1/3 cup grated",
+        "qty_ja": "1/3カップ（すりおろし）"
+      },
+      {
+        "id": "butter",
+        "qty_en": "1 tsp",
+        "qty_ja": "小さじ1"
+      },
+      {
+        "id": "salt",
+        "qty_en": "a pinch",
+        "qty_ja": "ひとつまみ"
+      },
+      {
+        "id": "black-pepper",
+        "qty_en": "a pinch",
+        "qty_ja": "少々"
+      }
+    ],
+    "steps_en": [
+      "Beat the eggs with the salt and pepper.",
+      "Melt the butter in a small non-stick pan over medium heat.",
+      "Pour in the eggs and stir gently for 20 seconds, then let the base set for 1 minute.",
+      "Scatter the cheese on one half and fold the other half over.",
+      "Cook for 1 more minute and slide onto a plate."
+    ],
+    "steps_ja": [
+      "卵に塩、こしょうを入れて溶く。",
+      "小さめのフライパンを中火にかけ、バターを溶かす。",
+      "卵液を流して20秒ほど混ぜ、1分ほど置いて底を固める。",
+      "半分にチーズをのせ、もう半分をかぶせて折る。",
+      "さらに1分焼いて皿に移す。"
+    ]
+  },
+  {
+    "id": "cheese-toastie",
+    "name_en": "Ham & cheese toastie",
+    "name_ja": "ハムチーズトースト",
+    "cuisine": "kiwi",
+    "time_min": 10,
+    "servings": 1,
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty_en": "2 slices",
+        "qty_ja": "2枚"
+      },
+      {
+        "id": "cheese",
+        "qty_en": "2 slices or 1/3 cup grated",
+        "qty_ja": "2枚（またはすりおろし1/3カップ）"
+      },
+      {
+        "id": "butter",
+        "qty_en": "2 tsp",
+        "qty_ja": "小さじ2"
+      },
+      {
+        "id": "ham",
+        "qty_en": "2 slices",
+        "qty_ja": "2枚"
+      }
+    ],
+    "steps_en": [
+      "Butter one side of each slice of bread.",
+      "Put one slice butter side down in a cold pan. Add the cheese and ham, then the second slice butter side up.",
+      "Cook on medium-low for 3 minutes until golden, then flip.",
+      "Cook for 3 more minutes until the cheese melts. Cut in half."
+    ],
+    "steps_ja": [
+      "パン2枚の片面にバターを塗る。",
+      "冷たいフライパンにバター面を下にしてパンを1枚置き、チーズとハムをのせ、もう1枚をバター面を上にして重ねる。",
+      "中弱火で3分焼いて焼き色がついたら裏返す。",
+      "さらに3分焼いてチーズを溶かし、半分に切る。"
+    ]
+  },
+  {
+    "id": "chicken-veg-stir-fry",
+    "name_en": "Chicken & veg stir-fry",
+    "name_ja": "鶏肉と野菜の炒め物",
+    "cuisine": "asian",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "chicken-breast",
+        "qty_en": "300g",
+        "qty_ja": "300g"
+      },
+      {
+        "id": "broccoli",
+        "qty_en": "1 small head",
+        "qty_ja": "小1個"
+      },
+      {
+        "id": "capsicum",
+        "qty_en": "1",
+        "qty_ja": "1個"
+      },
+      {
+        "id": "zucchini",
+        "qty_en": "1",
+        "qty_ja": "1本"
+      },
+      {
+        "id": "garlic",
+        "qty_en": "2 cloves",
+        "qty_ja": "2かけ"
+      },
+      {
+        "id": "soy-sauce",
+        "qty_en": "2 tbsp",
+        "qty_ja": "大さじ2"
+      },
+      {
+        "id": "oyster-sauce",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      }
+    ],
+    "steps_en": [
+      "Slice the chicken thinly. Cut the broccoli into small florets and slice the capsicum, zucchini and garlic.",
+      "Heat the oil in a large pan on high heat and cook the chicken for 4 minutes. Move it to a plate.",
+      "Cook the broccoli and zucchini for 4 minutes, then add the capsicum and garlic for 2 minutes.",
+      "Return the chicken. Add the soy sauce, oyster sauce and 3 tbsp water and toss for 2 minutes."
+    ],
+    "steps_ja": [
+      "鶏肉は薄切りにする。ブロッコリーは小房に分け、パプリカ、ズッキーニ、にんにくは薄切りにする。",
+      "大きめのフライパンに油を強火で熱し、鶏肉を4分炒めて取り出す。",
+      "ブロッコリーとズッキーニを4分炒め、パプリカとにんにくを加えて2分炒める。",
+      "鶏肉を戻し、しょうゆ、オイスターソース、水大さじ3を加えて2分炒め合わせる。"
+    ]
+  },
+  {
+    "id": "spaghetti-carbonara",
+    "name_en": "Spaghetti carbonara",
+    "name_ja": "カルボナーラ",
+    "cuisine": "western",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "spaghetti",
+        "qty_en": "200g",
+        "qty_ja": "200g"
+      },
+      {
+        "id": "bacon",
+        "qty_en": "4 rashers",
+        "qty_ja": "4枚"
+      },
+      {
+        "id": "eggs",
+        "qty_en": "2 + 1 yolk",
+        "qty_ja": "2個＋卵黄1個"
+      },
+      {
+        "id": "cheese",
+        "qty_en": "1/2 cup grated",
+        "qty_ja": "1/2カップ（すりおろし）"
+      },
+      {
+        "id": "frozen-peas",
+        "qty_en": "1/2 cup",
+        "qty_ja": "1/2カップ"
+      },
+      {
+        "id": "black-pepper",
+        "qty_en": "plenty, freshly ground",
+        "qty_ja": "たっぷり"
+      },
+      {
+        "id": "salt",
+        "qty_en": "for the pasta water",
+        "qty_ja": "ゆで湯用"
+      }
+    ],
+    "steps_en": [
+      "Boil the spaghetti in well-salted water for 10 minutes, adding the peas for the last 2 minutes. Keep 1/2 cup of the pasta water, then drain.",
+      "Cut the bacon into strips and fry it in a pan for 5 minutes until crisp.",
+      "Whisk the eggs, yolk, cheese and a lot of black pepper in a bowl.",
+      "Take the pan off the heat. Add the spaghetti to the bacon, then pour in the egg mixture and toss, adding splashes of pasta water until creamy.",
+      "Serve straight away with extra pepper."
+    ],
+    "steps_ja": [
+      "塩を多めに入れたお湯でスパゲッティを10分ゆでる（最後の2分でグリーンピースを加える）。ゆで汁1/2カップを取り分けて湯切りする。",
+      "ベーコンを細切りにし、フライパンで5分カリカリに炒める。",
+      "ボウルに卵、卵黄、チーズ、黒こしょうをたっぷり入れて混ぜる。",
+      "フライパンを火から下ろし、スパゲッティを加え、卵液を回し入れてあえる。ゆで汁を少しずつ足してなめらかにする。",
+      "すぐに盛り、黒こしょうをふる。"
+    ]
+  },
+  {
+    "id": "chicken-quesadilla",
+    "name_en": "Chicken quesadilla",
+    "name_ja": "チキンケサディーヤ",
+    "cuisine": "western",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "tortillas",
+        "qty_en": "4",
+        "qty_ja": "4枚"
+      },
+      {
+        "id": "chicken-breast",
+        "qty_en": "250g",
+        "qty_ja": "250g"
+      },
+      {
+        "id": "cheese",
+        "qty_en": "1 cup grated",
+        "qty_ja": "1カップ（すりおろし）"
+      },
+      {
+        "id": "capsicum",
+        "qty_en": "1/2",
+        "qty_ja": "1/2個"
+      },
+      {
+        "id": "onion",
+        "qty_en": "1/2",
+        "qty_ja": "1/2個"
+      },
+      {
+        "id": "canned-sweetcorn",
+        "qty_en": "1/2 can",
+        "qty_ja": "1/2缶"
+      },
+      {
+        "id": "avocado",
+        "qty_en": "1",
+        "qty_ja": "1個"
+      },
+      {
+        "id": "cooking-oil",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      }
+    ],
+    "steps_en": [
+      "Slice the chicken into thin strips. Slice the capsicum and onion. Slice the avocado.",
+      "Heat the oil in a pan and cook the chicken, onion and capsicum for 7 minutes. Add the drained corn.",
+      "Spread the filling and cheese over half of each tortilla and fold over.",
+      "Cook each quesadilla in a clean dry pan for 2 minutes per side until golden. Cut into wedges and serve with the avocado."
+    ],
+    "steps_ja": [
+      "鶏肉は細切り、パプリカと玉ねぎは薄切りにする。アボカドも切る。",
+      "フライパンに油を熱し、鶏肉、玉ねぎ、パプリカを7分炒める。水気を切ったコーンを加える。",
+      "トルティーヤの半分に具とチーズをのせて半分に折る。",
+      "きれいな空のフライパンで、片面2分ずつ焼き色がつくまで焼く。三角に切り、アボカドを添える。"
+    ]
+  },
+  {
+    "id": "bacon-egg-sandwich",
+    "name_en": "Bacon, egg & lettuce sandwich",
+    "name_ja": "ベーコンエッグサンド",
+    "cuisine": "kiwi",
+    "time_min": 15,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty_en": "4 slices",
+        "qty_ja": "4枚"
+      },
+      {
+        "id": "bacon",
+        "qty_en": "4 rashers",
+        "qty_ja": "4枚"
+      },
+      {
+        "id": "eggs",
+        "qty_en": "2",
+        "qty_ja": "2個"
+      },
+      {
+        "id": "lettuce",
+        "qty_en": "4 leaves",
+        "qty_ja": "4枚"
+      },
+      {
+        "id": "tomato",
+        "qty_en": "1",
+        "qty_ja": "1個"
+      },
+      {
+        "id": "butter",
+        "qty_en": "2 tsp",
+        "qty_ja": "小さじ2"
+      }
+    ],
+    "steps_en": [
+      "Fry the bacon in a pan for 5 minutes until crisp. Move it to a plate.",
+      "Fry the eggs in the bacon fat for 3 minutes.",
+      "Toast the bread and butter it. Slice the tomato.",
+      "Layer lettuce, tomato, bacon and egg on two slices and top with the other two."
+    ],
+    "steps_ja": [
+      "フライパンでベーコンを5分カリカリに焼き、取り出す。",
+      "ベーコンの脂で目玉焼きを3分焼く。",
+      "パンをトーストしてバターを塗る。トマトを切る。",
+      "2枚にレタス、トマト、ベーコン、目玉焼きをのせ、残りのパンではさむ。"
+    ]
+  },
+  {
+    "id": "creamy-mushroom-pasta",
+    "name_en": "Creamy mushroom pasta",
+    "name_ja": "きのこのクリームパスタ",
+    "cuisine": "western",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "penne",
+        "qty_en": "200g",
+        "qty_ja": "200g"
+      },
+      {
+        "id": "mushroom",
+        "qty_en": "200g",
+        "qty_ja": "200g"
+      },
+      {
+        "id": "cream",
+        "qty_en": "1/2 cup (125ml)",
+        "qty_ja": "1/2カップ（125ml）"
+      },
+      {
+        "id": "garlic",
+        "qty_en": "2 cloves",
+        "qty_ja": "2かけ"
+      },
+      {
+        "id": "spinach",
+        "qty_en": "2 handfuls",
+        "qty_ja": "2つかみ"
+      },
+      {
+        "id": "salt",
+        "qty_en": "1/2 tsp",
+        "qty_ja": "小さじ1/2"
+      },
+      {
+        "id": "black-pepper",
+        "qty_en": "a pinch",
+        "qty_ja": "少々"
+      }
+    ],
+    "steps_en": [
+      "Boil the penne in salted water for 10 minutes and drain, keeping a splash of the water.",
+      "Slice the mushrooms and garlic. Cook the mushrooms in a dry pan for 5 minutes, then add the garlic for 1 minute.",
+      "Pour in the cream, salt and pepper and simmer for 3 minutes.",
+      "Add the spinach and the penne and toss for 1 minute, loosening with the pasta water if needed."
+    ],
+    "steps_ja": [
+      "塩を入れたお湯でペンネを10分ゆで、ゆで汁を少し残して湯切りする。",
+      "きのことにんにくを薄切りにする。きのこを油なしのフライパンで5分炒め、にんにくを加えて1分炒める。",
+      "生クリーム、塩、こしょうを加えて3分煮る。",
+      "ほうれん草とペンネを加えて1分あえる。固ければゆで汁でのばす。"
+    ]
+  },
+  {
+    "id": "banana-pancakes",
+    "name_en": "Banana pancakes with yoghurt",
+    "name_ja": "バナナパンケーキ",
+    "cuisine": "kiwi",
+    "time_min": 20,
+    "servings": 2,
+    "ingredients": [
+      {
+        "id": "plain-flour",
+        "qty_en": "1 cup",
+        "qty_ja": "1カップ"
+      },
+      {
+        "id": "eggs",
+        "qty_en": "2",
+        "qty_ja": "2個"
+      },
+      {
+        "id": "milk",
+        "qty_en": "3/4 cup",
+        "qty_ja": "3/4カップ"
+      },
+      {
+        "id": "banana",
+        "qty_en": "2",
+        "qty_ja": "2本"
+      },
+      {
+        "id": "butter",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      },
+      {
+        "id": "yoghurt",
+        "qty_en": "4 tbsp",
+        "qty_ja": "大さじ4"
+      },
+      {
+        "id": "sugar",
+        "qty_en": "1 tbsp",
+        "qty_ja": "大さじ1"
+      }
+    ],
+    "steps_en": [
+      "Mash one banana in a bowl. Whisk in the eggs, milk and sugar, then stir in the flour until just mixed.",
+      "Melt a little butter in a non-stick pan on medium-low heat.",
+      "Pour in 1/4 cup of batter per pancake. Cook for 2 minutes until bubbles form, flip, and cook for 1 more minute.",
+      "Slice the second banana. Serve the pancakes with the banana and a spoon of yoghurt."
+    ],
+    "steps_ja": [
+      "ボウルでバナナ1本をつぶし、卵、牛乳、砂糖を混ぜ、小麦粉を加えてさっくり混ぜる。",
+      "フッ素加工のフライパンを中弱火にかけ、バターを少し溶かす。",
+      "生地を1/4カップずつ流し、2分焼いて泡が出たら裏返し、さらに1分焼く。",
+      "もう1本のバナナを切り、パンケーキとヨーグルトを添える。"
+    ]
+  },
+  {
+    "id": "pumpkin-kumara-soup",
+    "name_en": "Pumpkin & kumara soup",
+    "name_ja": "かぼちゃとクマラのスープ",
+    "cuisine": "kiwi",
+    "time_min": 30,
+    "servings": 3,
+    "ingredients": [
+      {
+        "id": "pumpkin",
+        "qty_en": "400g, in small cubes",
+        "qty_ja": "400g（小さな角切り）"
+      },
+      {
+        "id": "kumara",
+        "qty_en": "1 medium, in small cubes",
+        "qty_ja": "中1本（小さな角切り）"
+      },
+      {
+        "id": "onion",
+        "qty_en": "1",
+        "qty_ja": "1個"
+      },
+      {
+        "id": "stock-powder",
+        "qty_en": "2 tsp",
+        "qty_ja": "小さじ2"
+      },
+      {
+        "id": "cream",
+        "qty_en": "1/4 cup (60ml)",
+        "qty_ja": "1/4カップ（60ml）"
+      },
+      {
+        "id": "salt",
+        "qty_en": "1/2 tsp",
+        "qty_ja": "小さじ1/2"
+      },
+      {
+        "id": "black-pepper",
+        "qty_en": "a pinch",
+        "qty_ja": "少々"
+      }
+    ],
+    "steps_en": [
+      "Peel the pumpkin and kumara and cut them into 2cm cubes. Chop the onion.",
+      "Put the vegetables in a pot with the stock powder and 700ml of water. Bring to a boil.",
+      "Cover and simmer for 15 minutes until very soft.",
+      "Blend with a stick blender (or mash well). Stir in the cream, salt and pepper and heat for 2 minutes."
+    ],
+    "steps_ja": [
+      "かぼちゃとクマラは皮をむいて2cm角に切る。玉ねぎはざく切りにする。",
+      "鍋に野菜、スープの素、水700mlを入れて煮立てる。",
+      "ふたをして15分、とてもやわらかくなるまで煮る。",
+      "ハンドブレンダー（なければよくつぶす）でなめらかにし、生クリーム、塩、こしょうを加えて2分温める。"
+    ]
+  }
+]

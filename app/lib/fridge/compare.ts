@@ -1,0 +1,62 @@
+// Pure function: build baskets per store and decide which single store is cheapest.
+import type { CompareResult, PickedItem, Store, StoreBasket } from "./types";
+import { lineCost } from "./match";
+import type { Offer } from "./types";
+
+export type StoreOffers = {
+  store: Store;
+  distanceKm: number;
+  /** ingredientId → picked offer (null = not found at this store) */
+  picks: Record<string, Offer | null>;
+  source: StoreBasket["source"];
+  snapshotAt?: string;
+  error?: string;
+};
+
+export function buildBasket(missingIds: string[], so: StoreOffers): StoreBasket {
+  const items: PickedItem[] = missingIds.map((id) => {
+    const offer = so.picks[id] ?? null;
+    return { ingredientId: id, offer, lineTotal: offer ? lineCost(offer) : 0 };
+  });
+  const total = Math.round(items.reduce((s, i) => s + i.lineTotal, 0) * 100) / 100;
+  const missing = items.filter((i) => !i.offer).map((i) => i.ingredientId);
+  return {
+    store: so.store,
+    distanceKm: so.distanceKm,
+    items,
+    total,
+    foundCount: items.length - missing.length,
+    missingIds: missing,
+    source: so.source,
+    snapshotAt: so.snapshotAt,
+    error: so.error,
+  };
+}
+
+/**
+ * Sort baskets: stores with no prices last; then more ingredients found first;
+ * then cheaper total; then nearer.
+ * Ingredients that no store has are ignored when counting "complete".
+ */
+export function compareStores(missingIds: string[], storeOffers: StoreOffers[]): CompareResult {
+  const baskets = storeOffers.map((so) => buildBasket(missingIds, so));
+  const priced = baskets.filter((b) => b.source !== "error");
+  const notFoundAnywhere = missingIds.filter((id) => priced.every((b) => b.missingIds.includes(id)));
+
+  baskets.sort(
+    (a, b) =>
+      Number(a.source === "error") - Number(b.source === "error") ||
+      b.foundCount - a.foundCount ||
+      a.total - b.total ||
+      a.distanceKm - b.distanceKm
+  );
+
+  const want = missingIds.length - notFoundAnywhere.length;
+  const complete = baskets.filter((b) => b.source !== "error" && b.foundCount === want);
+  const savingVsSecond =
+    complete.length >= 2 && baskets[0] === complete[0]
+      ? Math.round((complete[1].total - complete[0].total) * 100) / 100
+      : null;
+
+  return { baskets, notFoundAnywhere, savingVsSecond };
+}

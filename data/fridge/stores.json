@@ -1,0 +1,245 @@
+[
+ {
+  "id": "pns-riccarton",
+  "chain": "paknsave",
+  "name": "PAK'nSAVE Riccarton",
+  "address": "Riccarton Rd, Riccarton",
+  "lat": -43.531,
+  "lng": 172.5962,
+  "storeId": "4a279605-eaa8-470d-bcd4-0a9e3c9ab43b"
+ },
+ {
+  "id": "pns-moorhouse",
+  "chain": "paknsave",
+  "name": "PAK'nSAVE Moorhouse",
+  "address": "Moorhouse Ave, Christchurch",
+  "lat": -43.5389,
+  "lng": 172.6383,
+  "storeId": "61dd754e-8525-4b9e-9e08-173389eea8a8"
+ },
+ {
+  "id": "pns-wainoni",
+  "chain": "paknsave",
+  "name": "PAK'nSAVE Wainoni",
+  "address": "Wainoni Rd, Wainoni",
+  "lat": -43.5132,
+  "lng": 172.694,
+  "storeId": "dbca5e00-f7f9-43ae-91de-031ad16f8a92"
+ },
+ {
+  "id": "pns-rangiora",
+  "chain": "paknsave",
+  "name": "PAK'nSAVE Rangiora",
+  "address": "High St, Rangiora",
+  "lat": -43.3251,
+  "lng": 172.599,
+  "storeId": "715f0e22-95e0-45ce-af3a-07057209976e"
+ },
+ {
+  "id": "pns-hornby",
+  "chain": "paknsave",
+  "name": "PAK'nSAVE Hornby",
+  "address": "Main South Rd, Hornby",
+  "lat": -43.5425,
+  "lng": 172.5228,
+  "storeId": "be4c4780-218e-425a-a90f-63e21773572b"
+ },
+ {
+  "id": "pns-papanui",
+  "chain": "paknsave",
+  "name": "PAK'nSAVE Papanui",
+  "address": "Main North Rd, Papanui",
+  "lat": -43.4854,
+  "lng": 172.615,
+  "storeId": "8cd700ae-d96f-4761-bd7a-805d6b93536d"
+ },
+ {
+  "id": "nw-ilam",
+  "chain": "newworld",
+  "name": "New World Ilam",
+  "address": "Clyde Rd, Ilam",
+  "lat": -43.524,
+  "lng": 172.571,
+  "storeId": "c6abac35-b75f-4a02-9b43-7ad5a7c7aa37"
+ },
+ {
+  "id": "nw-stanmore",
+  "chain": "newworld",
+  "name": "New World Stanmore",
+  "address": "Stanmore Rd, Linwood",
+  "lat": -43.522,
+  "lng": 172.659,
+  "storeId": "a0d86b5f-fdf4-44d1-b7a2-f418bdb37f4e"
+ },
+ {
+  "id": "nw-halswell",
+  "chain": "newworld",
+  "name": "New World Halswell",
+  "address": "Halswell Rd, Halswell",
+  "lat": -43.576,
+  "lng": 172.562,
+  "storeId": "95d161ea-9a31-4fca-acbe-96f271d627df"
+ },
+ {
+  "id": "nw-bishopdale",
+  "chain": "newworld",
+  "name": "New World Bishopdale",
+  "address": "Bishopdale, Christchurch",
+  "lat": -43.496,
+  "lng": 172.597,
+  "storeId": "b3158cd8-72b9-40e5-8c4e-abd43c1be305"
+ },
+ {
+  "id": "nw-ferry-road",
+  "chain": "newworld",
+  "name": "New World Ferry Road",
+  "address": "Ferry Rd, Woolston",
+  "lat": -43.545,
+  "lng": 172.668,
+  "storeId": "fc91d59f-6ab5-4447-8737-125e09e8e50e"
+ },
+ {
+  "id": "nw-wigram",
+  "chain": "newworld",
+  "name": "New World Wigram",
+  "address": "51 Skyhawk Rd, Wigram",
+  "lat": -43.5526,
+  "lng": 172.5578,
+  "storeId": "3ee7214b-6df4-4fdb-9dd6-3b2fc252ba6b"
+ },
+ {
+  "id": "nw-prestons",
+  "chain": "newworld",
+  "name": "New World Prestons",
+  "address": "Prestons, Christchurch",
+  "lat": -43.495,
+  "lng": 172.634,
+  "storeId": "5b8f8e3b-e1a0-4a11-b16b-9cfe782c124e"
+ },
+ {
+  "id": "ww-church-corner",
+  "chain": "woolworths",
+  "name": "Woolworths Church Corner",
+  "address": "Cnr Riccarton Rd & Hansons Lane, Christchurch",
+  "lat": -43.5319,
+  "lng": 172.5717,
+  "storeId": null
+ },
+ {
+  "id": "ww-colombo-st",
+  "chain": "woolworths",
+  "name": "Woolworths Colombo St",
+  "address": "219 Colombo St, Sydenham, Christchurch",
+  "lat": -43.5533,
+  "lng": 172.6356,
+  "storeId": null
+ },
+ {
+  "id": "ww-christchurch-airport",
+  "chain": "woolworths",
+  "name": "Woolworths Christchurch Airport",
+  "address": "530 Memorial Ave, Christchurch",
+  "lat": -43.4899,
+  "lng": 172.5477,
+  "storeId": null
+ },
+ {
+  "id": "ww-northlands",
+  "chain": "woolworths",
+  "name": "Woolworths Northlands",
+  "address": "Main North Road & Sawyers Arms Road, Papanui, Christchurch",
+  "lat": -43.4927,
+  "lng": 172.6099,
+  "storeId": null
+ },
+ {
+  "id": "ww-moorhouse-ave",
+  "chain": "woolworths",
+  "name": "Woolworths Moorhouse Ave",
+  "address": "347 Moorhouse Ave, Christchurch",
+  "lat": -43.5389,
+  "lng": 172.6418,
+  "storeId": null
+ },
+ {
+  "id": "ww-the-palms",
+  "chain": "woolworths",
+  "name": "Woolworths The Palms",
+  "address": "Marshland Road, Shirley, Christchurch",
+  "lat": -43.5066,
+  "lng": 172.6643,
+  "storeId": null
+ },
+ {
+  "id": "ww-hornby",
+  "chain": "woolworths",
+  "name": "Woolworths Hornby",
+  "address": "Main South Road & Chappie Place, Hornby, Christchurch",
+  "lat": -43.5429,
+  "lng": 172.527,
+  "storeId": null
+ },
+ {
+  "id": "ww-ferrymead",
+  "chain": "woolworths",
+  "name": "Woolworths Ferrymead",
+  "address": "999 Ferry Road, Ferrymead, Christchurch",
+  "lat": -43.5569,
+  "lng": 172.7025,
+  "storeId": null
+ },
+ {
+  "id": "ww-avonhead",
+  "chain": "woolworths",
+  "name": "Woolworths Avonhead",
+  "address": "Withells Road & Merrin Street, Avonhead, Christchurch",
+  "lat": -43.5112,
+  "lng": 172.5573,
+  "storeId": null
+ },
+ {
+  "id": "ww-new-brighton",
+  "chain": "woolworths",
+  "name": "Woolworths New Brighton",
+  "address": "12 Hawke Street, New Brighton, Christchurch",
+  "lat": -43.5068,
+  "lng": 172.7299,
+  "storeId": null
+ },
+ {
+  "id": "ww-rolleston",
+  "chain": "woolworths",
+  "name": "Woolworths Rolleston",
+  "address": "McCauley Street & Rolleston Drive, Rolleston",
+  "lat": -43.5982,
+  "lng": 172.3805,
+  "storeId": null
+ },
+ {
+  "id": "ww-eastgate",
+  "chain": "woolworths",
+  "name": "Woolworths Eastgate",
+  "address": "6 Buckleys Road, Linwood, Christchurch",
+  "lat": -43.5328,
+  "lng": 172.675,
+  "storeId": null
+ },
+ {
+  "id": "ww-belfast",
+  "chain": "woolworths",
+  "name": "Woolworths Belfast",
+  "address": "755 Main North Road, Belfast, Christchurch",
+  "lat": -43.4478,
+  "lng": 172.6283,
+  "storeId": null
+ },
+ {
+  "id": "ww-halswell",
+  "chain": "woolworths",
+  "name": "Woolworths Halswell",
+  "address": "5 Timberyard Drive, Halswell, Christchurch",
+  "lat": -43.5672,
+  "lng": 172.5771,
+  "storeId": null
+ }
+]

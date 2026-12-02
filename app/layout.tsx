@@ -19,8 +19,8 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "ShopMate",
-  description: "Find what you need at NZ supermarkets — in your language, at the best price",
+  title: "FridgeMate — cook from your fridge, shop once",
+  description: "Pick what is in your fridge, get easy recipes, and buy the rest at the single cheapest supermarket near you in Christchurch.",
 };
 
 export default function RootLayout({

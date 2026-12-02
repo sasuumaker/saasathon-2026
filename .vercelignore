@@ -1,0 +1,7 @@
+.env*
+!.env.local.example
+demo-video
+tmp
+pnpm-workspace.yaml
+.next
+node_modules
