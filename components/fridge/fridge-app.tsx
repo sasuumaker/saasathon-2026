@@ -65,7 +65,10 @@ const TEXT = {
   allItems: { en: "has everything", ja: "で全部そろう" },
   cheaperBy: { en: "cheaper than the next store", ja: "2位の店より安い" },
   missingAt: { en: "Not found at this store", ja: "この店で見つからなかった物" },
-  notHere: { en: "not found here", ja: "品が見つからない" },
+  cantAll: { en: "Can't buy everything here", ja: "この店では全部そろわない" },
+  missingShort: { en: "missing", ja: "品なし" },
+  partTotal: { en: "{x} of {y} items:", ja: "{y}品のうち{x}品で" },
+  withOther: { en: "Buying the rest at another store too: about", ja: "足りない物をほかの店でも買うと約" },
   notFoundAnywhere: { en: "Not found at any nearby store", ja: "近くの3店のどこでも見つからなかった物" },
   kmAway: { en: "km away", ja: "km" },
   livePrice: { en: "Live price", ja: "今の値段" },
@@ -499,12 +502,16 @@ function StoreResult({ result, lang }: { result: CompareResult; lang: Lang }) {
         <p className="mt-1 text-lg font-bold">
           {best.store.name} <span className="text-sm font-normal text-[var(--color-text-secondary)]">· {best.distanceKm} {t("kmAway", lang)}</span>
         </p>
-        <p className="mt-1 text-2xl font-bold text-[var(--color-sage)]">
-          {money(best.total)}
-          {best.missingIds.length === 0 && result.notFoundAnywhere.length === 0 && (
-            <span className="ml-2 text-sm font-normal text-[var(--color-text-secondary)]">{t("allItems", lang)}</span>
-          )}
-        </p>
+        {storeMissing(best, result).length === 0 ? (
+          <p className="mt-1 text-2xl font-bold text-[var(--color-sage)]">
+            {money(best.total)}
+            {result.notFoundAnywhere.length === 0 && (
+              <span className="ml-2 text-sm font-normal text-[var(--color-text-secondary)]">{t("allItems", lang)}</span>
+            )}
+          </p>
+        ) : (
+          <TotalLine basket={best} result={result} lang={lang} />
+        )}
         {result.savingVsSecond !== null && result.savingVsSecond > 0 && (
           <p className="mt-1 text-sm font-semibold text-[var(--color-terracotta)]">
             {money(result.savingVsSecond)} {t("cheaperBy", lang)}
@@ -536,20 +543,43 @@ function StoreResult({ result, lang }: { result: CompareResult; lang: Lang }) {
               <p className="text-sm text-[var(--color-text-muted)]">{t("noPrice", lang)}</p>
             ) : (
               <>
-                <p className="text-lg font-bold">
-                  {money(b.total)}
-                  {b.missingIds.length > 0 && (
-                    <span className="ml-2 text-xs font-normal text-[var(--color-terracotta)]">
-                      ({b.missingIds.length} {t("notHere", lang)})
-                    </span>
-                  )}
-                </p>
+                <TotalLine basket={b} result={result} lang={lang} />
                 <BasketItems basket={b} lang={lang} />
               </>
             )}
           </div>
         ))}
       </div>
+    </div>
+  );
+}
+
+/** Items this store is missing that some other store has */
+function storeMissing(b: StoreBasket, result: CompareResult) {
+  return b.missingIds.filter((id) => !result.notFoundAnywhere.includes(id));
+}
+
+/**
+ * Total for one store. A store that cannot supply everything does not get a big total
+ * (it would look cheaper than it is); it shows what is missing and the comparable amount.
+ */
+function TotalLine({ basket: b, result, lang }: { basket: StoreBasket; result: CompareResult; lang: Lang }) {
+  const missing = storeMissing(b, result);
+  if (missing.length === 0) return <p className="text-lg font-bold">{money(b.total)}</p>;
+  const want = b.items.length - result.notFoundAnywhere.length;
+  return (
+    <div className="mt-1" data-testid="incomplete-total">
+      <p className="text-sm font-semibold text-[var(--color-terracotta)]">
+        {t("cantAll", lang)} ({missing.length} {t("missingShort", lang)})
+      </p>
+      <p className="text-xs text-[var(--color-text-secondary)]">
+        {t("partTotal", lang).replace("{x}", String(want - missing.length)).replace("{y}", String(want))} {money(b.total)}
+      </p>
+      {b.withOtherStores !== undefined && (
+        <p className="text-sm">
+          {t("withOther", lang)} <span className="font-bold">{money(b.withOtherStores)}</span>
+        </p>
+      )}
     </div>
   );
 }

@@ -55,6 +55,23 @@ export function compareStores(
       a.distanceKm - b.distanceKm
   );
 
+  // For stores that miss something: add the cheapest price of each missing item found elsewhere,
+  // so the total can be compared fairly with stores that have everything
+  for (const b of priced) {
+    const fillable = b.missingIds.filter((id) => !notFoundAnywhere.includes(id));
+    if (fillable.length === 0) continue;
+    let extra = 0;
+    for (const id of fillable) {
+      const prices = priced
+        .filter((o) => o !== b)
+        .map((o) => o.items.find((i) => i.ingredientId === id))
+        .filter((i): i is PickedItem => !!i && !!i.offer)
+        .map((i) => i.lineTotal);
+      extra += Math.min(...prices);
+    }
+    b.withOtherStores = Math.round((b.total + extra) * 100) / 100;
+  }
+
   const want = missingIds.length - notFoundAnywhere.length;
   const complete = baskets.filter((b) => b.source !== "error" && b.foundCount === want);
   const savingVsSecond =

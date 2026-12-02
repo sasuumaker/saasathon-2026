@@ -101,6 +101,11 @@ export type StoreBasket = {
   missingIds: string[];
   /** "live" = fetched now, "snapshot" = saved prices, "error" = no prices */
   source: "live" | "snapshot" | "error";
+  /**
+   * Only when items are missing here: this store's total plus the cheapest price of each
+   * missing item at the other stores (= what you pay if you also go to a second store)
+   */
+  withOtherStores?: number;
   snapshotAt?: string;
   error?: string;
 };

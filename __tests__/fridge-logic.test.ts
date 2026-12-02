@@ -172,6 +172,10 @@ describe("compareStores", () => {
     const res = compareStores(["mirin", "onion"], [so("cheap-but-missing", { mirin: null, onion: offer("Onion", 1) }), so("full", { mirin: offer("Mirin", 5), onion: offer("Onion", 1.2) })]);
     expect(res.baskets[0].store.id).toBe("full");
     expect(res.baskets[1].missingIds).toEqual(["mirin"]);
+    // the cheaper-looking store costs more once the missing mirin is bought elsewhere
+    expect(res.baskets[1].total).toBe(1);
+    expect(res.baskets[1].withOtherStores).toBe(6);
+    expect(res.baskets[0].withOtherStores).toBeUndefined();
   });
 
   test("abnormal: an item no store has is reported and does not block the comparison", () => {
