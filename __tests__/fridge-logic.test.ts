@@ -198,3 +198,35 @@ describe("normalise prices without member cards", () => {
     expect(multi.price).toBe(9.39);
   });
 });
+
+describe("priceStore falls back to saved prices", () => {
+  const realFetch = global.fetch;
+  afterEach(() => {
+    global.fetch = realFetch;
+  });
+
+  test("when the supermarket cannot be reached, saved prices are used and marked as such", async () => {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const { priceStore } = require("@/app/lib/fridge/live");
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const stores: Store[] = require("@/data/fridge/stores.json");
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const ingredients: Ingredient[] = require("@/data/fridge/ingredients.json");
+    global.fetch = jest.fn().mockRejectedValue(new Error("network down")) as unknown as typeof fetch;
+    const store = stores.find((s) => s.id === "pns-riccarton")!;
+    const onion = ingredients.find((i) => i.id === "onion")!;
+    const res = await priceStore(store, [onion], 500);
+    expect(res.source).toBe("snapshot");
+    expect(res.picks.onion?.name).toBeTruthy();
+    expect(res.snapshotAt).toBeTruthy();
+  });
+
+  test("a store with no saved prices reports an error instead of a wrong total", async () => {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const { priceStore } = require("@/app/lib/fridge/live");
+    global.fetch = jest.fn().mockRejectedValue(new Error("network down")) as unknown as typeof fetch;
+    const store: Store = { id: "pns-nowhere", chain: "paknsave", name: "x", address: "", lat: 0, lng: 0, storeId: "x" };
+    const res = await priceStore(store, [ing("onion")], 500);
+    expect(res.source).toBe("error");
+  });
+});
